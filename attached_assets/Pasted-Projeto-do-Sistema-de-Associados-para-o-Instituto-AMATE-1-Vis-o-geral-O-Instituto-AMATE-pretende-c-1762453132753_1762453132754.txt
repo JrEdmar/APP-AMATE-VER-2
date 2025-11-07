@@ -1,0 +1,52 @@
+Projeto do Sistema de Associados para o Instituto AMATE
+1. Visão geral
+
+O Instituto AMATE pretende criar um clube de associados que ofereça benefícios concretos aos tutores de cães e gatos enquanto se beneficia da credibilidade e da infraestrutura do instituto. No Brasil existem diversos clubes de benefícios para pets, como o Clube Pet Health e o Clubz (Petz), que concedem descontos significativos em medicamentos, vacinas e serviços veterinários, frete grátis acima de determinado valor e acesso antecipado a promoções. Por exemplo, o Clube Pet Health garante até 50 % de desconto em produtos veterinários e frete grátis em compras acima de R$ 150
+clube.planopethealth.com.br
+, enquanto o programa Clubz da Petz oferece níveis Bronze, Prata, Ouro e Diamante; o nível Prata custa 12× R$ 6,90 e dá 10 % de desconto em banho e tosa, e o nível Diamante (12× R$ 24,90) inclui frete grátis e 30 % de desconto em serviços como consultas, vacinas e exames
+petz.com.br
+. O aplicativo PetEvo oferece cupons de 20 % a 100 % de desconto em banho, tosa, ração, vacinas, medicamentos e higiene, além de permitir acumular pontos para trocar por produtos ou serviços
+petevo.com.br
+.
+
+O projeto do AMATE se inspira nesses modelos, mas propõe uma associação simples com mensalidade única de R$ 29,90, visando transparência, rede de parceiros confiáveis e regras claras de uso.
+
+2. Objetivos
+
+Facilitar o acesso a cuidados essenciais (consultas, exames básicos, vacinas, odontologia veterinária, nutrição, banho e tosa) a preços reduzidos.
+
+Reduzir o custo logístico de compra e entrega de ração e medicamentos, oferecendo frete grátis ou subsidiado conforme limite mensal.
+
+Criar uma rede de parceiros credenciados (clínicas veterinárias, pet shops, agropecuárias, laboratórios, serviços de telemedicina) que ofereça valores diferenciados aos associados.
+
+Gerar valor para o Instituto AMATE, ampliando sua influência na causa animal, monetizando através das mensalidades e melhorando a percepção de responsabilidade social.
+
+3. Estrutura de associação
+3.1 Plano Único (R$ 29,90/mês)
+
+Cobertura: 1 tutor + até 2 pets (cães/gatos); cada pet adicional: +R$ 8,90/mês.
+
+Carência: 15 dias para serviços eletivos; sem carência para triagem online.
+
+Renovação: mensal automática; cancelamento a qualquer momento (respeitando prazos de faturamento e consumos realizados).
+
+3.2 Benefícios
+Benefício	Descrição	Limites e condições
+Consultas clínicas	Consultas presenciais ou remotas com veterinários da rede com preços AMATE (25 % a 30 % abaixo da tabela pública), inspirados em programas como o Petz, que oferecem 10 % a 30 % de desconto em serviços
+petz.com.br
+.	Até 2 consultas/semestre por pet; carência de 15 dias; no-show gera advertência.
+Exames básicos	Hemograma, parasitológico, função renal/hepática; preço reduzido com base em convenção.	Limite de 1 pacote de exames/ano por pet; descontos progressivos para exames adicionais.
+Odontologia veterinária	Limpeza preventiva e orientação dental.	1 procedimento/ano; coparticipação de R$ 120.
+Vacinação e vermifugação	Campanhas sazonais com preço especial (antirrábica, polivalente, vermífugos).	Valores com 30 % de desconto; limites por calendário oficial.
+Entrega de ração grátis	Entrega gratuita de ração em áreas atendidas, similar ao frete grátis oferecido em outros clubes
+clube.planopethealth.com.br
+.	Até 2 entregas/mês; pedido mínimo de R$ 79; regiões limitadas.
+Ração beta (“Kit degustação”)	Participação em testes de assinatura de ração, enviando kits de amostra para feedback dos tutores.	Seleção de participantes; obrigação de enviar feedback e fotos; 1 kit/mês enquanto durar o programa.
+Banho e tosa com desconto	Parcerias com pet shops locais para oferecer 10 % de desconto (pode chegar a 20 % ou mais em campanhas especiais, semelhante aos programas Petz
+petz.com.br
+).	Limite: 1 banho/mês por pet; tosa com desconto 2 vezes/ano.
+Funeral e cremação	Assistência funeral para pets (velório e cremação), a exemplo dos benefícios de assistência oferecidos em outros clubes
+brasilbeneficios.club
+.	Cobertura integral ou coparticipação conforme contrato; carência de 3 meses.
+Teleorientação veterinária	Atendimento via chat/voz para dúvidas e triagem; encaminhamento para clínicas.	Sem limite mensal, exceto moderação de 30 min por sessão.
+Seguro de responsabilidade civil (opcional)	Proteção contra danos causados a terceiros pelo pet.	Adicional de R$ 5,00/mês por pet; cobertura até R$ 5.000/ano.

@@ -1,0 +1,363 @@
+Instituto AMATE – Projeto do Sistema de Associados
+1) Proposta de valor (resumo executivo)
+
+O que é: um clube de associados (R$ 29,90/mês) que dá acesso a uma rede de credenciados (veterinárias, agropecuárias, pet shops, clínicas odontológicas veterinárias, laboratórios, entregas de ração) com valores diferenciados, entrega grátis em cidades atendidas, atendimento básico essencial com fila de prioridade, além de benefícios beta (ex.: “assinatura de rações free” em pilotos limitados).
+
+Como funciona: o associado contrata o plano, recebe um cartão de filiado (físico/virtual), acessa o app/portal e consome serviços nos parceiros credenciados mediante regras de uso (limites de valor/quantidade, carência, janelas de agendamento e conduta).
+
+Por que existe: baixar custo do cuidado contínuo do pet, garantir previsibilidade de atendimento e criar uma malha de proteção e bem-estar com logística simplificada.
+
+2) Modelos de associação e regras-chave
+2.1. Planos (preço de referência)
+
+Plano Único AMATE: R$ 29,90/mês (padrão de lançamento).
+
+1 tutor + até 2 pets (cães/gatos). Pet extra: +R$ 8,90/mês.
+
+Carência: 15 dias para serviços eletivos; sem carência para orientações remotas/triagem.
+
+Renovação: mensal automática, cancelável a qualquer tempo (com regras de saldo/benefícios).
+
+Futuro: Plano Família (até 5 pets), Plano Sênior (maior desconto em checkups), Plano Multi-pets para ONGs.
+
+2.2. Benefícios (com limites operacionais)
+
+Entrega grátis de ração (áreas cobertas; limite: 2 entregas/mês; tíquete mínimo R$ X).
+
+Consultas clínicas com valor diferenciado (ex.: -25% sobre tabela AMATE) e prioridade em agenda.
+
+Odontologia veterinária (limpeza preventiva com coparticipação mínima; limite: 1/ano).
+
+Exames básicos com preço AMATE (hemograma, parasitológico, função renal/hepática – rede credenciada).
+
+Teleorientação (chat/voz) para triagem e encaminhamento (12h/dia no piloto).
+
+Ração “free” (beta tester): participação em pilotos com lotes limitados (regra: feedback obrigatório + 1 foto do pet; 1 kit/mês enquanto durar o teste e conforme seleção).
+
+Campanhas sazonais (vacinação antirrábica, vermifugação, antipulgas) com preço AMATE.
+
+2.3. Regras de conduta (exemplos)
+
+Uso responsável (sem revenda/transferência de descontos).
+
+Agendamento respeitado; no-show com 12h de antecedência = 1 advertência; 2 no-shows → bloqueio de 30 dias para aquele serviço.
+
+Limites por benefício (entregas/mês, consultas/ano por pet, teto de desconto).
+
+Conduta nos parceiros: respeito a fila, equipe, instalações; sanções por descumprimento.
+
+3) Governança e compliance
+
+Conselho AMATE (estratégia e auditoria de benefícios).
+
+Comitê Veterinário (protocolos clínicos, revisão de redes e indicadores de qualidade).
+
+Compliance e LGPD: DPO indicado; base legal de tratamento (execução de contrato/legítimo interesse); políticas de privacidade, retenção de dados, gestão de consentimento; anonimização para analytics; Data Processing Addendum com parceiros.
+
+Consumidor: política clara de cancelamento, estorno proporcional, canais de SAC/OUVIDORIA (plataforma + e-mail + WhatsApp comercial).
+
+4) Arquitetura funcional (visão de produto)
+4.1. Módulos
+
+Adesão & Cobrança
+
+Onboarding, checagem CPF/telefone, cadastro de pets, pagamento recorrente, notas fiscais.
+
+Carteira de Associado
+
+Cartão virtual com QR Code/NFC, status do plano, saldo e limites.
+
+Rede Credenciada
+
+Busca geolocalizada, agendamento, “Preço AMATE” visível, documentos do parceiro, avaliações.
+
+Benefícios & Regras
+
+Motor de regras (limites mensais/anuais, carências, coparticipações) + trilhas de elegibilidade.
+
+Pedidos & Entregas
+
+Catálogo (ração/produtos elegíveis), frete AMATE, SLA de entrega, comprovação (foto/assinatura).
+
+Atendimento & Teleorientação
+
+Chat/voz, triagem com questionários de sinais vitais/comportamentais, prontuário resumido do pet.
+
+Parcerias & Billing B2B
+
+Precificação por parceiro, split de pagamentos, repasse de coparticipações, extratos e conciliação.
+
+Relatórios & KPIs
+
+Uso por benefício, ativação, LTV, NPS, fraude, SLA parceiros.
+
+4.2. Papéis/Perfis de acesso
+
+Admin AMATE: tudo + auditoria.
+
+Operador AMATE: suporte, ajustes contratuais, segunda via de cartão.
+
+Parceiro (clínica/agro/pet): agenda, preços, check-in de associado, faturamento.
+
+Logística: roteirização, confirmação de entrega.
+
+Associado: consumo de benefícios, agendamento, suporte.
+
+Médico-veterinário: prontuário resumido do pet, protocolos, confirmação de atendimento.
+
+5) Experiência do usuário (fluxos essenciais)
+5.1. Onboarding do Associado
+
+Cadastro → 2) pets → 3) pagamento → 4) aceite de termos → 5) cartão virtual liberado
+Carências e limites são exibidos já no dashboard.
+
+5.2. Agendamento em parceiro
+
+Busca → escolhe clínica → vê preço AMATE e janela de prioridade → confirma → recebe QR/ID para check-in.
+
+5.3. Compra de ração com entrega grátis
+
+Seleciona produto → valida elegibilidade (limite/área/tíquete) → escolhe janela de entrega → confirma → recebe tracking.
+
+5.4. Teleorientação
+
+Chat/voz → triagem (perguntas guiadas) → orientações + encaminhamento → gera protocolo.
+
+6) Operação com Parceiros
+6.1. Credenciamento
+
+KYC simplificado (CNPJ, alvarás, CRMV responsável técnico, conta bancária para repasse).
+
+Upload de tabela AMATE (preços com desconto versus tabela cheia).
+
+SLA e política de agendamento (janelas, encaixes de prioridade).
+
+6.2. Repasse e conciliação
+
+Split no ato da venda (associado paga coparticipação; AMATE paga complemento se previsto).
+
+Extratos quinzenais; divergências tratadas via painel.
+
+6.3. Qualidade
+
+NPS por atendimento, auditoria de prontuário (quando aplicável), flag de comportamento inadequado.
+
+7) Tecnologia
+7.1. Stack sugerida
+
+Frontend: Next.js (web + PWA); React Native (app futuro).
+
+Backend: Node.js (NestJS) ou Python (FastAPI); PostgreSQL; Redis (cache).
+
+Autenticação: OAuth2/JWT; “Sign in with Google/Apple”.
+
+Pagamentos: PSP local (cartão, Pix, débito) com tokenização e assinatura recorrente.
+
+Observabilidade: logs estruturados, métricas (Prometheus/Grafana), Sentry.
+
+Infra: containers (Docker), CI/CD, ambientes (dev/stage/prod).
+
+LGPD: segregação de dados, criptografia at-rest/in-transit, rotação de chaves.
+
+7.2. Modelo de dados (tabelas principais)
+
+users (id, nome, cpf, email, phone, role, status)
+
+pets (id, user_id, nome, espécie, raça, idade, peso, alergias)
+
+memberships (id, user_id, plano, preço, status, dt_adesão, dt_renovação, carência_fim)
+
+benefits (id, nome, tipo, regra_id)
+
+rules (id, json_rule, limites_mensais, carência_dias, coparticipação)
+
+usage_ledger (id, user_id, pet_id, benefit_id, parceiro_id, data, valor, status)
+
+partners (id, cnpj, nome_fantasia, tipo, geo, docs, tabela_amate_id)
+
+partner_prices (id, partner_id, sku/serviço, preço_cheio, preço_amate)
+
+orders (id, user_id, itens, total, frete, janela, status, comprovantes)
+
+appointments (id, user_id, pet_id, partner_id, serviço, data, status, checkin_code)
+
+invoices (id, membership_id, competência, valor, método, status, nf_link)
+
+support_tickets (id, user_id, canal, assunto, prioridade, status)
+
+audits (id, actor_id, ação, alvo, payload, timestamp)
+
+7.3. API (esboço REST)
+
+Autenticação
+
+POST /auth/signup → cria conta;
+
+POST /auth/login → JWT;
+
+POST /auth/refresh.
+
+Associados
+
+GET /me → perfil + plano + limites;
+
+POST /pets / GET /pets;
+
+GET /benefits → com status de elegibilidade;
+
+GET /ledger → histórico de uso.
+
+Rede/Serviços
+
+GET /partners?lat=&lng=&tipo=
+
+POST /appointments / GET /appointments/:id / POST /appointments/:id/checkin
+
+POST /orders / GET /orders/:id (com validação de entrega grátis)
+
+Admin/Parceiro
+
+POST /partners (credenciamento)
+
+POST /partners/:id/prices
+
+GET /reports/usage?period=
+
+POST /rules (motor de regras)
+
+POST /billing/settlements (fechamentos)
+
+Segurança
+
+JWT + RBAC (roles), rate limits, webhooks com assinatura HMAC, idempotency keys.
+
+8) Identidade e “Cartão de Filiado”
+
+Cartão virtual no app (NFC/QR Code), exibindo: Nome do Tutor, ID de Associado, Pets vinculados, validade do plano, QR “validar elegibilidade”.
+
+Cartão físico (opcional): PVC/QR; envio após 30 dias de adimplência.
+
+Verificação em parceiro: leitura do QR → GET /eligibility/:member_id?benefit= retorna “Apto/Não apto”, limites e coparticipação.
+
+9) Conteúdo jurídico essencial (versões iniciais)
+
+Termos de Uso do Clube; Política de Privacidade (LGPD); Política de Cancelamento e Reembolso; Código de Conduta (associado e parceiro); Contrato de Credenciamento (parceiros); DPA (tratamento de dados).
+
+Regras de limites/carências integradas aos Termos e expostas no app (transparência).
+
+10) Marketing & Aquisição
+
+Canais: Instagram/TikTok (cases reais de economia), parcerias com ONGs e protetores; SEO local (“veterinária + bairro + AMATE”); cupons de 1º mês.
+
+Provas: depoimentos, economia real (“antes/depois”), mapa de rede credenciada.
+
+Ações: campanhas sazonais (vacina/antipulgas), live com veterinários, programa “Indique e Ganhe” (1 mês grátis ao indicar 2 amigos ativos).
+
+11) Indicadores (KPIs)
+
+Ativação (D7), Adoção de benefícios (MoM), LTV/CAC, Churn voluntário/involuntário, NPS, Uso por parceiro, SLA de entrega, taxa de no-show, fraude/prevenção.
+
+12) Roadmap (90 dias)
+
+Fase 1 – Fundação (semana 1–4)
+
+Motor de assinaturas (PSP + Pix), cadastro pets, carteira digital, credenciamento de 10 parceiros-piloto, 1 cidade base (ex.: Florianópolis).
+
+Teletriagem texto + base de benefícios (entregas 2/mês, agendamento básico).
+
+Fase 2 – Expansão (semana 5–8)
+
+Agendamento completo, check-in QR, split de pagamento parceiros, catálogo de ração com entrega grátis em 3 bairros.
+
+Piloto “Rações Free (beta)” com 200 associados.
+
+Fase 3 – Escala (semana 9–12)
+
+App PWA, relatórios/BI, NPS in-app, campanhas sazonais, 40 parceiros, 3 cidades.
+
+13) Usuários-exemplo por seção (para testes internos)
+
+Admin AMATE
+
+admin.amate / role: admin
+
+oper.amate / role: operator
+
+Associado
+
+maria.souza (CPF fictício), pets: Thor (cão), Luna (gata) / role: member
+
+joao.pereira / role: member
+
+Parceiro – Clínica Vet
+
+clivet.centro (CNPJ fictício) / role: partner (tipo: clínica)
+
+vet.saovicente / role: partner
+
+Parceiro – Agro/Pet Shop
+
+agro.bairro / role: partner (tipo: varejo)
+
+petfeliz.loja1 / role: partner
+
+Logística
+
+log.frota01 / role: logistics
+
+log.central / role: logistics_manager
+
+Médico-Veterinário
+
+dr.paula.crmvv / role: vet
+
+dr.ricardo.crmvv / role: vet
+
+Senhas reais não devem ser compartilhadas em texto; usar gerador e exigir MFA.
+
+14) Motor de Regras (exemplos práticos)
+
+Entrega grátis: limite_entregas=2/mês, valor_minimo=R$ 79,00, area=CEP_list.
+
+Consulta com desconto: max=2/semestre/pet, desconto=25%, carencia=15 dias.
+
+Odontologia: 1/ano/pet, coparticipacao=R$ 120,00.
+
+Ração beta: critério=seleção, obrigação=feedback+foto, limite=1 kit/mês.
+
+No-show: tolerancia=2/ano, bloqueio=30 dias serviço.
+
+15) Segurança e antifraude
+
+KYC leve (CPF + selfie + prova de vida para primeira retirada/benefício alto).
+
+Detecção de abuso: múltiplos pedidos fora do padrão, revenda de produtos, uso compartilhado de conta → flags e revisão manual.
+
+Auditoria: trilhas imutáveis (audits), retenção 5 anos.
+
+16) Materiais e comunicação
+16.1. Páginas essenciais (site/app)
+
+Home (proposta + CTA), Como Funciona, Benefícios, Rede Credenciada (mapa), Planos e Preços, Perguntas Frequentes, Área do Associado, Área do Parceiro, Contato/Suporte, Políticas (LGPD/Termos/Cancelamento).
+
+16.2. Playbooks
+
+Atendimento (tom de voz, tempos, escalonamento).
+
+Operação de Parceiros (como confirmar elegibilidade, registrar atendimento, faturar).
+
+Crise/Incidente (queda de serviço, vazamento, animal em risco – como proceder).
+
+17) Backoffice – “Sistema Gerente” (o cérebro)
+
+Dashboard: assinantes ativos, inadimplentes, uso por benefício, mapa de demanda.
+
+Gestão de Regras: criar/editar regras sem deploy (JSON configs versionadas).
+
+Rede: on-boarding e KYC de parceiros, gestão de preços AMATE, auditoria.
+
+Faturamento: mensalidades, splits, conciliação, notas fiscais.
+
+Suporte: tickets, SLAs, macros de atendimento, reembolsos.
+
+Relatórios: export CSV/BI; APIs para data warehouse.
